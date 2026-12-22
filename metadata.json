@@ -1,0 +1,6 @@
+{
+  "name": "VITA-X 2028 — Cellular & Neural Sanctuary",
+  "description": "Futuristic 2028 biohacking, longevity, and neuro-aesthetics clinic featuring spatial glass UI, biometric state presets, an interactive 3D cellular layer inspector, and an AI longevity protocol configurator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
